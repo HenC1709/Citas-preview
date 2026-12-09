@@ -1,0 +1,2 @@
+Start-Process powershell -ArgumentList "-NoExit", "-Command", "dotnet watch --project src/Reservacion.Api --launch-profile http"
+Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd client; npm run dev"
